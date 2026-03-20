@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4caf8d, #7b5fa3, #d47b7b);
+  color: white;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  position: relative;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #ffa55c;
+}
+
+/* Nav */
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+}
+
+nav .active {
+  background: #ffa55c;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+/* Register Button */
+.register-btn {
+  background: #ffa55c;
+  padding: 8px 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+}
+
+/* Hamburger */
+.menu-toggle {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 80px;
+  min-height: 90vh;
+}
+
+.content h1 {
+  font-size: 48px;
+}
+
+.content span {
+  color: #ffa55c;
+}
+
+.content p {
+  margin: 15px 0 25px;
+  color: #ddd;
+}
+
+/* Buttons */
+.info-btn {
+  border: 1px solid #ffa55c;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: #ffa55c;
+  text-decoration: none;
+}
+
+
+/* ------------------ */
+/* 📱 MOBILE STYLES */
+/* ------------------ */
+@media (max-width: 768px) {
+
+  header {
+    padding: 20px;
+  }
+
+  /* Show hamburger */
+  .menu-toggle {
+    display: block;
+  }
+
+  /* Hide nav by default */
+  nav {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+  }
+
+  nav.active {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 0;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  /* Hide register button on small screens */
+  .register-btn {
+    display: none;
+  }
+
+  /* Hero layout stack */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+  }
+
+  .content h1 {
+    font-size: 32px;
+  }
+
+  .youtube-btn {
+    margin-top: 30px;
+  }
+}
+
+/* 📱 EXTRA SMALL DEVICES */
+@media (max-width: 480px) {
+  .content h1 {
+    font-size: 26px;
+  }
+
+  .content p {
+    font-size: 13px;
+  }
+}

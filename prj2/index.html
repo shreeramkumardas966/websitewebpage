@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Webpage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Logo.</div>
+
+    <!-- Hamburger -->
+    <div class="menu-toggle" id="menu-toggle">
+      ☰
+    </div>
+
+    <nav id="nav">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#" class="active">Services</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Project</a></li>
+      </ul>
+    </nav>
+
+    <a href="#" class="register-btn">Register</a>
+  </header>
+
+  <section class="hero">
+    <div class="content">
+      <h1>
+        HTML & <span>CSS</span><br>
+        WEBPAGE DESIGN
+      </h1>
+
+      <p>
+        We build different types of webpage designs for different purposes
+      </p>
+
+      <a href="#" class="info-btn">More Info</a>
+    </div>
+
+   
+  </section>
+
+  <script>
+    const toggle = document.getElementById("menu-toggle");
+    const nav = document.getElementById("nav");
+
+    toggle.onclick = () => {
+      nav.classList.toggle("active");
+    };
+  </script>
+
+</body>
+</html>
